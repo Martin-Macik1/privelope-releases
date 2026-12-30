@@ -11,8 +11,8 @@ This repository holds only the installers and their fingerprints. The source cod
 ## Check that you have the original file
 Compare the SHA-256 fingerprint with the one in the release notes.
 
-- Windows (PowerShell): `Get-FileHash .\Privelope-0.3.0-win-x64.exe`
-- Mac (Terminal): `shasum -a 256 Privelope-0.3.0-mac-arm64.dmg`
+- Windows (PowerShell): `Get-FileHash .\Privelope-0.3.1-win-x64.exe`
+- Mac (Terminal): `shasum -a 256 Privelope-0.3.1-mac-arm64.dmg`
 
 ## Po slovensky
 Privelope zakryje v dokumente mená, firmy, čísla a ďalšie citlivé údaje skôr, než ho vložíš do AI, a v odpovedi ich vráti späť. Beží v tvojom počítači. Návod je na https://privelope.com/sk/. Tu sú iba inštalátory a ich odtlačky, zdrojový kód zatiaľ verejný nie je.
