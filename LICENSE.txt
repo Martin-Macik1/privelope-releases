@@ -1,0 +1,13 @@
+Privelope
+Copyright (c) 2026 EM Labs, s.r.o.
+
+You may download, install and use Privelope free of charge, at home and at work.
+
+You may not sell it, change it and pass it on as your own, or remove this notice.
+Parts written by other authors keep their own licences, listed in
+THIRD-PARTY-NOTICES.txt.
+
+Privelope is a preview and is provided as it is, without warranty of any kind.
+It can miss a detail. Read the sealed text before you send it anywhere.
+To the extent the law allows, EM Labs, s.r.o. is not liable for damage caused by
+using the app.
