@@ -1,0 +1,16 @@
+Privelope language model
+Copyright (c) 2026-2027 EM Labs, s.r.o.
+
+The model is part of Privelope. You may use it free of charge in the Privelope app
+and on privelope.com, at home and at work. You are also welcome to download it to
+test it, study it and compare it with other models.
+
+Would you like to use it in your own product, or publish it somewhere else?
+Please write to us first: hello@privelope.com
+
+The model builds on work by other authors, listed in SOURCES.txt. Their work keeps
+its own licences, and this notice does not limit any rights they give you.
+
+The model can miss a detail. Always read the sealed text before you send it
+anywhere. It is provided as it is, without warranty. To the extent the law allows,
+EM Labs, s.r.o. is not liable for damage caused by using it.
