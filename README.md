@@ -1,4 +1,4 @@
-# Privelope 3, language model for the browser version
+# Privelope 4, language model for the browser version
 
 These files are used by https://privelope.com/try.html. The page downloads them only after you turn the model on, checks their SHA-256 fingerprints and runs them in your browser. Your text is never sent here.
 

@@ -1,4 +1,4 @@
-Privelope 3, what the model is based on and what it was trained on
+Privelope 4, what the model is based on and what it was trained on
 
 Base model
 - mmBERT-small, MIT licence, Center for Language and Speech Processing, Johns Hopkins University
@@ -6,11 +6,15 @@ Base model
 
 Training data
 - Invented texts written by a language model on our own computer
-- Invented contracts written by Claude (Anthropic) and GPT (OpenAI)
+- Invented contracts and business documents written by Claude (Anthropic) and GPT (OpenAI)
 - Paragraphs of Wikipedia, CC BY-SA 4.0, Wikipedia contributors, labelled by the model
   DeTars-PII, Apache License 2.0
 - A sample of OpenPII 1M, CC BY 4.0, Ai4Privacy, converted to our labels
   https://huggingface.co/datasets/ai4privacy/pii-masking-openpii-1m
+- A sample of nym-pii-multilingual, MIT licence, byteowlz / Wismut, converted to our labels
+- A sample of the training data of kiji, Apache License 2.0, Dataiku, converted to our labels
+- Public Czech contracts from the state Register of Contracts. Names, addresses and numbers
+  were replaced by invented ones before training
 
 No documents of our users were used. The app does not send them to us.
 
